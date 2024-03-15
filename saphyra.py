@@ -61,7 +61,7 @@ class Saphyra(object):
 
     def exit(self):
         self.stats()
-        print "Shutting down Saphyra"
+        print("Shutting down Saphyra")
 
     def __del__(self):
         self.exit()
